@@ -41,6 +41,7 @@ export const HomePage = () => {
             key={digimon.id}
             name={digimon.name}
             image={digimon.image}
+            id={digimon.id}
             // level={digimon.levels[0]?.level || ""}
             // types={digimon.types.map((t) => t.type).join(", ")}
             // attribute={digimon.attributes[0]?.attribute || ""}
