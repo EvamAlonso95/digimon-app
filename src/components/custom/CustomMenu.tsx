@@ -8,6 +8,10 @@ import {
 
 import { cn } from "@/lib/utils";
 
+import logo from "../../assets/logo_digimon.png";
+
+// import logo from "../assets/logo_digimon.png";
+
 export const CustomMenu = () => {
   const { pathname } = useLocation();
 
@@ -18,30 +22,33 @@ export const CustomMenu = () => {
   };
 
   return (
-    <NavigationMenu className="py-5">
-      <NavigationMenuList>
-        {/* Home */}
-        <NavigationMenuItem>
-          <NavigationMenuLink
-            asChild
-            className={cn(isActive("/") && "bg-slate-200 ", "p-2 rounded-md")}
-          >
-            <Link to="/">Inicio</Link>
-          </NavigationMenuLink>
-        </NavigationMenuItem>
-        {/* Search */}
-        <NavigationMenuItem>
-          <NavigationMenuLink
-            asChild
-            className={cn(
-              isActive("/search") && "bg-slate-200 ",
-              "p-2 rounded-md",
-            )}
-          >
-            <Link to="/search">Buscar digimon</Link>
-          </NavigationMenuLink>
-        </NavigationMenuItem>
-      </NavigationMenuList>
-    </NavigationMenu>
+    <>
+      <img src={logo} />
+      <NavigationMenu className="py-5">
+        <NavigationMenuList>
+          {/* Home */}
+          <NavigationMenuItem>
+            <NavigationMenuLink
+              asChild
+              className={cn(isActive("/") && "bg-slate-200 ", "p-2 rounded-md")}
+            >
+              <Link to="/">Inicio</Link>
+            </NavigationMenuLink>
+          </NavigationMenuItem>
+          {/* Search */}
+          <NavigationMenuItem>
+            <NavigationMenuLink
+              asChild
+              className={cn(
+                isActive("/search") && "bg-slate-200 ",
+                "p-2 rounded-md",
+              )}
+            >
+              <Link to="/search">Buscar digimon</Link>
+            </NavigationMenuLink>
+          </NavigationMenuItem>
+        </NavigationMenuList>
+      </NavigationMenu>
+    </>
   );
 };
